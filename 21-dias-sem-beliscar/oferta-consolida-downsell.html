@@ -187,6 +187,80 @@
       .pain strong { color: var(--green-800); }
       @media (prefers-color-scheme: dark) { .pain strong { color: #8fd6a4; } }
 
+      /* ---------- 3b. O mecanismo (3 fases) ---------- */
+      .mechanism { margin-top: 36px; }
+      .mechanism h2 {
+        font-family: "Lora", Georgia, serif;
+        font-size: 1.42rem; font-weight: 700;
+        margin: 0 0 8px; text-align: center;
+      }
+      .mechanism-intro {
+        text-align: center; color: var(--ink-soft);
+        font-size: 1rem; line-height: 1.6;
+        margin: 0 auto 16px; max-width: 32em;
+      }
+      .mechanism-intro strong { color: var(--ink); }
+      .phase-list { margin: 0; padding: 0; list-style: none; }
+      .phase-list li {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px 18px; margin-bottom: 10px;
+      }
+      .phase-list li:last-child { margin-bottom: 0; }
+      .phase-name { display: block; font-weight: 800; font-size: 1.03rem; margin-bottom: 3px; }
+      .phase-name span { color: var(--green-800); }
+      @media (prefers-color-scheme: dark) { .phase-name span { color: #8fd6a4; } }
+      .phase-list p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.55; }
+      .mechanism-note {
+        margin: 16px 0 0; text-align: center;
+        font-size: 1rem; line-height: 1.6;
+      }
+      .mechanism-note strong { color: var(--green-800); }
+      @media (prefers-color-scheme: dark) { .mechanism-note strong { color: #8fd6a4; } }
+
+      /* ---------- 3c. Comparação com o genérico ---------- */
+      .compare { margin-top: 36px; }
+      .compare h2 {
+        font-family: "Lora", Georgia, serif;
+        font-size: 1.42rem; font-weight: 700;
+        margin: 0 0 8px; text-align: center;
+      }
+      .compare-intro {
+        text-align: center; color: var(--ink-soft);
+        font-size: 1rem; line-height: 1.6;
+        margin: 0 auto 16px; max-width: 32em;
+      }
+      .compare-grid { display: grid; gap: 12px; }
+      @media (min-width: 560px) { .compare-grid { grid-template-columns: 1fr 1fr; } }
+      .compare-box {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px;
+        background: var(--paper);
+      }
+      .compare-box h3 { margin: 0 0 10px; font-size: 1.03rem; font-weight: 800; }
+      .compare-box ul { margin: 0; padding: 0; list-style: none; }
+      .compare-box li {
+        position: relative;
+        padding: 5px 0 5px 26px;
+        font-size: 0.97rem; line-height: 1.5; color: var(--ink-soft);
+      }
+      .compare-box li::before {
+        content: "✕"; position: absolute; left: 4px; top: 5px;
+        color: var(--red-700); font-weight: 800;
+      }
+      .compare-box.yes { border: 2px solid var(--green-800); background: var(--green-50); }
+      .compare-box.yes li { color: var(--ink); }
+      .compare-box.yes li::before {
+        content: ""; position: absolute; left: 4px; top: 12px;
+        width: 13px; height: 7px;
+        border-left: 3px solid var(--green-700);
+        border-bottom: 3px solid var(--green-700);
+        transform: rotate(-45deg);
+      }
+      @media (prefers-color-scheme: dark) { .compare-box.yes li::before { border-color: #8fd6a4; } }
+
       /* ---------- 4. O que você recebe ---------- */
       .receives { margin-top: 36px; }
       .receives h2 {
@@ -488,7 +562,7 @@
             <span class="hero-badge">Só nesta página</span>
             <h1>Última oportunidade — o Consolida 45 por <span class="price-hl">R$47</span></h1>
             <p class="product-name">Consolida 45 — Rotina Saudável em 45 Dias</p>
-            <p class="hero-sub">Os 21 dias acabam e, sem um plano, a rotina volta ao que era e a fome da noite volta com ela — e leva o seu emagrecimento junto. O Consolida 45 torna a sua rotina automática em 45 dias. Última oportunidade: R$20 a menos, só nesta página — se sair, perde esta oferta.</p>
+            <p class="hero-sub">Os 21 dias acabam. Sem um plano para depois, a rotina volta ao que era, a fome da noite volta com ela — e leva o seu emagrecimento junto. O Consolida 45 é o plano para os 45 dias a seguir: 3 fases, dia a dia, com tracker e check-in semanal, para a sua rotina nova ficar de vez. O método completo por R$47, só nesta página.</p>
 
             <div class="hero-price">
               <div class="price-row">
@@ -518,19 +592,70 @@
       <!-- 3. A dor -->
       <section class="pain">
         <p>Os 21 dias foram o começo.</p>
-        <p>Sem consolidar, <strong>os velhos hábitos voltam</strong> — e o esforço se perde.</p>
-        <p>Os próximos 45 dias são o que transforma esforço em hábito — e o hábito é o que segura o emagrecimento.</p>
+        <p>No dia 22, a rotina acaba — e sem um plano para depois, <strong>os velhos hábitos voltam um a um</strong>: o fim de semana sem plano, a vida social, a fome da noite.</p>
+        <p>O espelho é o primeiro a mostrar. Os próximos 45 dias são o que transforma esforço em rotina — e a rotina é o que segura o emagrecimento.</p>
+      </section>
+
+      <!-- 3b. O mecanismo único: 45 dias em 3 fases -->
+      <section class="mechanism">
+        <h2>O plano para depois dos 21 dias</h2>
+        <p class="mechanism-intro">O que quase ninguém te diz: <strong>os 21 dias são o começo, não o fim.</strong> O Consolida 45 é o plano para os 45 dias a seguir — em 3 fases, dia a dia — para a rotina nova não escapar quando a rotina dos 21 dias acabar.</p>
+        <ul class="phase-list">
+          <li>
+            <span class="phase-name">Fase 1 — Estabilizar <span>(dias 22–35)</span></span>
+            <p>A rotina nova ganha firmeza: organização das refeições e preparação semanal em 60 minutos, para não dependeres da força de vontade todos os dias.</p>
+          </li>
+          <li>
+            <span class="phase-name">Fase 2 — Vida real <span>(dias 36–49)</span></span>
+            <p>O plano entra na vida real: fim de semana e vida social com plano, para a rotina não se desfazer fora de casa.</p>
+          </li>
+          <li>
+            <span class="phase-name">Fase 3 — Autonomia <span>(dias 50–66)</span></span>
+            <p>A rotina passa a ser tua: sono e hábitos diários, com o tracker e o check-in semanal a corrigir a rota a tempo.</p>
+          </li>
+        </ul>
+        <p class="mechanism-note">O <strong>tracker de hábitos</strong> mostra cada dia. O <strong>check-in semanal</strong> corrige a rota antes de a rotina escapar. E se um dia correr mal, a <strong>recuperação em 24h</strong> põe-te de volta no plano no dia seguinte.</p>
+      </section>
+
+      <!-- 3c. Comparação: genérico vs. Consolida -->
+      <section class="compare">
+        <h2>A diferença entre continuar sozinha e consolidar</h2>
+        <p class="compare-intro">Um plano de 21 dias sem continuação acaba no dia 21. O resto fica por tua conta.</p>
+        <div class="compare-grid">
+          <div class="compare-box">
+            <h3>Sem o Consolida</h3>
+            <ul>
+              <li>O plano de 21 dias acaba — e depois é "continua sozinha"</li>
+              <li>Fim de semana e vida social sem plano</li>
+              <li>Quando um dia corre mal, não há como voltar</li>
+              <li>A rotina escapa sem ninguém notar — até o espelho mostrar</li>
+            </ul>
+          </div>
+          <div class="compare-box yes">
+            <h3>Com o Consolida 45</h3>
+            <ul>
+              <li>Plano dia a dia para os 45 dias depois dos 21</li>
+              <li>3 fases: Estabilizar, Vida real e Autonomia</li>
+              <li>Tracker de hábitos e check-in semanal</li>
+              <li>Fim de semana e vida social com plano — e recuperação em 24h se um dia falhar</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <!-- 4. O que você recebe -->
       <section class="receives">
         <h2>O que você recebe</h2>
-        <p class="receives-intro">É o <strong>mesmo Consolida 45</strong>, com os mesmos conteúdos — <strong>R$20 a menos</strong>, só nesta página.</p>
+        <p class="receives-intro">É o <strong>mesmo Consolida 45</strong>, o método completo, sem nada cortado — <strong>R$20 a menos</strong>, só nesta página.</p>
         <ul>
           <li><strong>Plano dia a dia</strong> dos próximos 45 dias</li>
           <li><strong>3 fases:</strong> Estabilizar, Vida real e Autonomia</li>
+          <li><strong>Organização das refeições</strong> e preparação semanal em 60 minutos</li>
+          <li><strong>Fim de semana e vida social</strong> com plano</li>
+          <li><strong>Sono e hábitos diários</strong></li>
           <li><strong>Tracker de hábitos</strong> para acompanhar cada dia</li>
           <li><strong>Check-in semanal</strong> para corrigir a rota a tempo</li>
+          <li><strong>Recuperação em 24h</strong> quando um dia corre mal</li>
           <li>Só <strong>20 minutos por dia</strong></li>
         </ul>
       </section>
@@ -584,6 +709,10 @@
         <div class="faq-item">
           <h3>Preciso disto depois do protocolo?</h3>
           <p>Sim — é o próximo passo: os 21 dias são o começo, os 45 dias tornam a rotina automática e seguram o seu emagrecimento.</p>
+        </div>
+        <div class="faq-item">
+          <h3>É o mesmo produto que custava R$67?</h3>
+          <p>Sim. É o Consolida 45 completo — as 3 fases, o plano dia a dia, o tracker e o check-in semanal. Nada foi cortado: só o preço é menor, só nesta página.</p>
         </div>
         <div class="faq-item">
           <h3>Como recebo?</h3>
